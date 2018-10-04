@@ -1,4 +1,4 @@
-Welcome to the mems-beadando wiki!
+Üdvözöllek a mems-beadando wiki oldalán!
 
 ***
 # Eszközök
