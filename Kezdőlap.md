@@ -4,5 +4,5 @@
 # Eszközök 
 
 * Arduino Uno
-* Ethernet board
+* Ethernet board (hanrun hr91105a)
 * DHT21 szenzor (AM2301)
