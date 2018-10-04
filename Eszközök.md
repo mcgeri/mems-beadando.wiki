@@ -1,0 +1,3 @@
+- Arduino Uno
+- Ethernet board
+- DHT21 szenzor (AM2301)
