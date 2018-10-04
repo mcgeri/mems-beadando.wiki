@@ -1,7 +1,7 @@
 Üdvözöllek a mems-beadando wiki oldalán!
 
 ***
-# Eszközök
+# Eszközök 
 
 * Arduino Uno
 * Ethernet board
