@@ -8,9 +8,16 @@
 6. Az ethernet panel 5V pin-jébe csatlakoztassuk a DHT senzor piros színű kábelét. Ez biztosítja az áramellátást.
 7. Az ethernet panel GND pin-jébe csatlakoztassuk a DHT senzor fekete színű kábelét. Ez biztosítja a testet.
 ***
-8. Csatlakoztassunk az UTP kábelt az etehernet panel RJ45-ös aljzatába, majd csatlakoztassuk az USB kábelt az arduino USB portjához és a számítógéphez.
+8. Csatlakoztassunk az UTP kábelt az etehernet panel RJ45-ös aljzatába, majd csatlakoztassuk az USB kábelt az arduino USB portjához, de a számítógéphez ne, amíg az Arudino Studio nem lett telepítve!
+
+# Telepítés/Fordítás
+1. Töltsük le az arduino honlapjáról a számítógépünknek megfelelő Arduino Studio-t. (https://www.arduino.cc/en/Main/Software)
+2. Telepítsük a programot. 
+3. Csatlakoztassuk az arduinot a számítógéphez.
+3. Ellenőrizzük az eszközkezelőben, hogy megfelelő drivert sikerült e feltelepíteni.
 
 # Regisztráció
 ## Thnigspeak
 
 ## Blyink
+
