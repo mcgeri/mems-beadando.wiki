@@ -16,6 +16,13 @@
 3. Csatlakoztassuk az arduino-t a számítógéphez.
 4. Ellenőrizzük az eszközkezelőben, hogy megfelelő drivert sikerült e feltelepíteni.
 ![](https://github.com/mcgeri/mems-beadando/blob/master/Eszk%C3%B6zkezel%C5%91.PNG)
+5. Indítsuk el az Arudino nevű programot.
+6. Tools/Board menü alatt válasszuk ki az "Arduino/Genuino Uno"-t
+7. Tools/Port menü alatt válasszuk ki azt a portot, ahol az Arduino eszköz neve szerepel.
+8. Töltsük le az Ethernet, Blynk és DHT példakönyvtárakat a Sketch/Include Library/Lybrary Manager alatt.
+9. Keresőbe először írjuk be DHT kulcsszót. Telepítsük a DHT sensor library 1.2.2-es verzióját.
+10. DHT írjuk át a keresőben Blynk-re majd telepítsük a Blynk 0.5.4-es verzióját.
+11. Blynk-et írjuk át a keresőben Ethernet-re majd telepítsük az Ethernet 2.0.0-ás verzióját.
 
 # Regisztráció
 ## Thnigspeak
