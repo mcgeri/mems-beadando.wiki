@@ -47,4 +47,6 @@ Starting ethernet...192.168.28.128
 ## Thnigspeak
 
 ## Blynk
-
+1. töltse le az alkalmazást a készülékére.
+   * [IOS](https://itunes.apple.com/us/app/blynk-control-arduino-raspberry/id808760481?ls=1&mt=8)
+   * [Android](https://play.google.com/store/apps/details?id=cc.blynk)
