@@ -28,6 +28,19 @@
 14. #define DHTTYPE DHT21 sor állítja be, hogy milyen eszközzel használjuk. Jelen esetben a DHT21.
 15. char auth[] = "d8bfff1ed6cb40ab8197ffa5ac07c6bb"; sorban kell megadni a Blynk regisztrálásakor emailben kapott api kulcsot. 
 16. String writeAPIKey = "P5JTDZFCHQTUQDL8";   sorban kell megadni a Thnigspeak regisztrálásakor kapott api kulcsot. Ez később is elérhető a weboldalukon.
+17. Ezen beállítok megadása után jöhet a fordítás. Sketch/Upload menü elindulása után történik. 
+18. Ha minden sikeres volt, akkor Toos/Serial Monitor elindítása után az alábbi üzeneteket fogjuk kapni:
+Starting ethernet...192.168.28.128
+* * Connecting to Blynk…
+* * Connecting to ThingSpeak…
+* * &field1=29.80&field2=27.40
+* * Connecting to Blynk…
+* * Connecting to ThingSpeak…
+* * &field1=29.70&field2=27.30
+* * Connecting to Blynk…
+* * Connecting to ThingSpeak…
+* * &field1=29.70&field2=27.40
+
 
 # Regisztráció
 ## Thnigspeak
