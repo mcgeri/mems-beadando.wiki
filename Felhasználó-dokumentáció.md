@@ -23,6 +23,7 @@
 9. Keresőbe először írjuk be DHT kulcsszót. Telepítsük a DHT sensor library 1.2.2-es verzióját.
 10. DHT írjuk át a keresőben Blynk-re majd telepítsük a Blynk 0.5.4-es verzióját.
 11. Blynk-et írjuk át a keresőben Ethernet-re majd telepítsük az Ethernet 2.0.0-ás verzióját.
+12. Töltsük le a már elkészült programkódot, majd nyissuk meg az Arduino fordítóba. (https://github.com/mcgeri/mems-beadando/blob/master/Memsbeadando.ino)
 
 # Regisztráció
 ## Thnigspeak
