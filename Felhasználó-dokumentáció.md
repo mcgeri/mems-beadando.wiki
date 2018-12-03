@@ -49,7 +49,8 @@
 2. Hozzon létre egy új csatornát.
 3. A csatornának adjon nevet, majd hozzon létre két mezőt a hőmérséklet és páratartalomnak. Menthető a csatorna beállításai.
 ![](https://github.com/mcgeri/mems-beadando/blob/master/ThnigSpeak.PNG)
-4. Az elkészült csatorna API Keys menüje alatt a Write API Key mezőnél találjuk a programunkhoz szükséges kulcsot.
+4. Az elkészült csatorna API Keys menüje alatt a Write API Key mezőnél találjuk a programunkhoz szükséges kulcsot.+
+5. A Public View menü-re kattintva majd ezt a linket megosztva ismerőseinkkel/barátainkkal is megoszthatjuk az adatokat.
 
 ## Blynk
 1. töltse le az alkalmazást a készülékére.
