@@ -48,7 +48,7 @@
 1. Regisztráljon a [ThingSpeak](https://thingspeak.com/) weboldalon. https://thingspeak.com/
 2. Hozzon létre egy új csatornát.
 3. A csatornának adjon nevet, majd hozzon létre két mezőt a hőmérséklet és páratartalomnak. Menthető a csatorna beállításai.
-https://github.com/mcgeri/mems-beadando/blob/master/ThnigSpeak.PNG
+![](https://github.com/mcgeri/mems-beadando/blob/master/ThnigSpeak.PNG)
 4. Az elkészült csatorna API Keys menüje alatt a Write API Key mezőnél találjuk a programunkhoz szükséges kulcsot.
 
 ## Blynk
