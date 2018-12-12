@@ -34,7 +34,7 @@
 18. String writeAPIKey = "P5JTDZFCHQTUQDL8";   sorban kell megadni a Thnigspeak regisztrálásakor kapott api kulcsot. Ez később is elérhető a weboldalukon.
 19. Ezen beállítok megadása után jöhet a fordítás. Sketch/Upload menü elindulása után történik. 
 20. Ha minden sikeres volt, akkor Toos/Serial Monitor elindítása után az alábbi péládhoz hasonló üzeneteket fogjuk kapni:
-  Thingspeak és Blynk esetén:
+  1. Thingspeak és Blynk esetén:
    * Starting ethernet...192.168.28.128
    * Connecting to Blynk…
    * Connecting to ThingSpeak…
@@ -45,7 +45,7 @@
    * Connecting to Blynk…
    * Connecting to ThingSpeak…
    * &field1=29.70&field2=27.40
- Thingspeak és webserver esetén:
+ 2. Thingspeak és webserver esetén:
    * Update temp/hum...
    * Refresh rate:60
    * Starting ethernet...192.168.28.122
