@@ -19,17 +19,19 @@
 5. Indítsuk el az Arudino nevű programot.
 6. Tools/Board menü alatt válasszuk ki az "Arduino/Genuino Uno"-t
 7. Tools/Port menü alatt válasszuk ki azt a portot, ahol az Arduino eszköz neve szerepel.
-8. Töltsük le az Ethernet, Blynk és DHT példakönyvtárakat a Sketch/Include Library/Lybrary Manager alatt.
+8. Töltsük le az Ethernet, Blynk és DHT példakönyvtárakat a Sketch/Include Library/Library Manager alatt.
 9. Keresőbe először írjuk be DHT kulcsszót. Telepítsük a DHT sensor library 1.2.2-es verzióját.
 10. DHT írjuk át a keresőben Blynk-re majd telepítsük a Blynk 0.5.4-es verzióját.
 11. Blynk-et írjuk át a keresőben Ethernet-re majd telepítsük az Ethernet 2.0.0-ás verzióját.
-12. Töltsük le a már elkészült programkódot, majd nyissuk meg az Arduino fordítóba. (https://github.com/mcgeri/mems-beadando/blob/master/Memsbeadando.ino)
-13. #define DHTPIN 2 sor határozza meg, hogy a korábban 2-es pin-be dugott érzékelő jele itt fog érkezni. 
-14. #define DHTTYPE DHT21 sor állítja be, hogy milyen eszközzel használjuk. Jelen esetben a DHT21.
-15. char auth[] = "d8bfff1ed6cb40ab8197ffa5ac07c6bb"; sorban kell megadni a Blynk regisztrálásakor emailben kapott api kulcsot. 
-16. String writeAPIKey = "P5JTDZFCHQTUQDL8";   sorban kell megadni a Thnigspeak regisztrálásakor kapott api kulcsot. Ez később is elérhető a weboldalukon.
-17. Ezen beállítok megadása után jöhet a fordítás. Sketch/Upload menü elindulása után történik. 
-18. Ha minden sikeres volt, akkor Toos/Serial Monitor elindítása után az alábbi péládhoz hasonló üzeneteket fogjuk kapni:
+12. Töltsük le a SimpleTimer kiegészítőt. Az alábbi helyról: https://github.com/jfturcot/SimpleTimer (Clone or Download menü, majd download zip.)
+13. Telepítsük az Arudino program Sketch/Include Library/Add .ZIP Library menüje alatt a letöltött zip kiválasztásával. 
+14. Töltsük le a már elkészült programkódot, majd nyissuk meg az Arduino fordítóba. (https://github.com/mcgeri/mems-beadando/blob/master/Memsbeadando.ino)
+15. #define DHTPIN 2 sor határozza meg, hogy a korábban 2-es pin-be dugott érzékelő jele itt fog érkezni. 
+16. #define DHTTYPE DHT21 sor állítja be, hogy milyen eszközzel használjuk. Jelen esetben a DHT21.
+17. char auth[] = "d8bfff1ed6cb40ab8197ffa5ac07c6bb"; sorban kell megadni a Blynk regisztrálásakor emailben kapott api kulcsot. 
+18. String writeAPIKey = "P5JTDZFCHQTUQDL8";   sorban kell megadni a Thnigspeak regisztrálásakor kapott api kulcsot. Ez később is elérhető a weboldalukon.
+19. Ezen beállítok megadása után jöhet a fordítás. Sketch/Upload menü elindulása után történik. 
+20. Ha minden sikeres volt, akkor Toos/Serial Monitor elindítása után az alábbi péládhoz hasonló üzeneteket fogjuk kapni:
    * Starting ethernet...192.168.28.128
    * Connecting to Blynk…
    * Connecting to ThingSpeak…
@@ -40,7 +42,7 @@
    * Connecting to Blynk…
    * Connecting to ThingSpeak…
    * &field1=29.70&field2=27.40
-19. Ellenőrizzük az adatokat a Thnigspeak weboldalán és a Blynk alaklamzásban.
+21. Ellenőrizzük az adatokat a Thnigspeak weboldalán (és a Blynk alaklamzásban).
 
 
 # Regisztráció
