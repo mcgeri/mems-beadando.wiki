@@ -34,6 +34,7 @@
 18. String writeAPIKey = "P5JTDZFCHQTUQDL8";   sorban kell megadni a Thnigspeak regisztrálásakor kapott api kulcsot. Ez később is elérhető a weboldalukon.
 19. Ezen beállítok megadása után jöhet a fordítás. Sketch/Upload menü elindulása után történik. 
 20. Ha minden sikeres volt, akkor Toos/Serial Monitor elindítása után az alábbi péládhoz hasonló üzeneteket fogjuk kapni:
+  Thingspeak és Blynk esetén:
    * Starting ethernet...192.168.28.128
    * Connecting to Blynk…
    * Connecting to ThingSpeak…
@@ -44,7 +45,23 @@
    * Connecting to Blynk…
    * Connecting to ThingSpeak…
    * &field1=29.70&field2=27.40
+ Thingspeak és webserver esetén:
+   * Update temp/hum...
+   * Refresh rate:60
+   * Starting ethernet...192.168.28.122
+   * Update temp/hum...
+   * Temp:30.10  Hum:26.80
+   * Adatkuldes a ThingSpeaknek
+   * &field1=30.10&field2=26.80
+   * Update temp/hum...
+   * Temp:30.20  Hum:26.80
+   * Adatkuldes a ThingSpeaknek
+   * &field1=30.20&field2=26.80
+
 21. Ellenőrizzük az adatokat a Thnigspeak weboldalán (és a Blynk alaklamzásban).
+22. Webserver-es verzió estén, a böngészőbe a soros porti monitoron visszakapott IP címet beírva az alábbi felületet látjuk:
+![](https://github.com/mcgeri/mems-beadando/blob/master/weboldal.PNG)
+Itt módosítható a frissítés gyakorisága és látható az aktuális utolsó adat, valamint a sikeres frissítések száma.
 
 
 # Regisztráció
