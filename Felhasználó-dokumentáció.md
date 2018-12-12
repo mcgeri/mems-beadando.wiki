@@ -25,7 +25,7 @@
 11. Blynk-et írjuk át a keresőben Ethernet-re majd telepítsük az Ethernet 2.0.0-ás verzióját.
 12. Töltsük le a SimpleTimer kiegészítőt. Az alábbi helyról: https://github.com/jfturcot/SimpleTimer (Clone or Download menü, majd download zip.)
 13. Telepítsük az Arudino program Sketch/Include Library/Add .ZIP Library menüje alatt a letöltött zip kiválasztásával. 
-14. Töltsük le a már elkészült programkódot, majd nyissuk meg az Arduino fordítóba. (https://github.com/mcgeri/mems-beadando/blob/master/Memsbeadando.ino)
+14. Töltsük le a már elkészült programkódot, majd nyissuk meg az Arduino fordítóba. (https://github.com/mcgeri/mems-beadando/blob/master/Memsbeadando.ino)->Thingspeak és Blynk (https://github.com/mcgeri/mems-beadando/blob/master/WandThink.ino)->Thingspeak és webserver
 15. #define DHTPIN 2 sor határozza meg, hogy a korábban 2-es pin-be dugott érzékelő jele itt fog érkezni. 
 16. #define DHTTYPE DHT21 sor állítja be, hogy milyen eszközzel használjuk. Jelen esetben a DHT21.
 17. char auth[] = "d8bfff1ed6cb40ab8197ffa5ac07c6bb"; sorban kell megadni a Blynk regisztrálásakor emailben kapott api kulcsot. 
