@@ -13,3 +13,4 @@
 1. Legfőbb probléma az uno kicsi memória mérete okozza. Így a 3 funkció nem rakható össze egy kódban, mert nem lehet ráfordítani. Első lépésként az uno-t egy magára cserélném. 
 2. Mai világban senki nem szeret látni kábeleket a házában ezért az ethernet boardot egy ESP8266-os wifi-s modulra cserélném.
 3. Megá-ra cserélés esetén a saját webserver is tovább fejleszthető lenne. 
+4. Az áramellátást az USB helyett elemre cserélni.
