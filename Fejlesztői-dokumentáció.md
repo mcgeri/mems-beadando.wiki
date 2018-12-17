@@ -5,8 +5,11 @@
 ***
 3. A thingspeak rendelkezik online felülettel. A grafikonok egyedire szabhatóak és létezik rajta publikus csatorna, ahol az adatok másokkal is megoszthatóak. 
 4. A Blynk ugyan nem érhető el böngészőn keresztül, de a mobilos alkalmazásuk a két legnagyobb platformra megjelent, ingyenes és könnyen kezelhető. 
+***
+5. A program kapott egy webes felületet, a jelenleg minimális információkat jelenít meg. 
 
 # Fejlesztési lehetőség
 
 1. Legfőbb probléma az uno kicsi memória mérete okozza. Így a 3 funkció nem rakható össze egy kódban, mert nem lehet ráfordítani. Első lépésként az uno-t egy magára cserélném. 
 2. Mai világban senki nem szeret látni kábeleket a házában ezért az ethernet boardot egy ESP8266-os wifi-s modulra cserélném.
+3. Megá-ra cserélés esetén a saját webserver is tovább fejleszthető lenne. 
