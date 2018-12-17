@@ -8,6 +8,13 @@
 ***
 5. A program kapott egy webes felületet, a jelenleg minimális információkat jelenít meg. 
 
+# Jelenlegi megoldás előnyei
+1. Költséghatékony megoldás.
+2. Külső érzékelő pontosabb mint a panelra szerelt társai.
+3. Kis méret és áram fogyasztás.
+4. Alkatrészek könnyen beszerezhetőek.
+5. Az arduino rendelkezik egy nagy közösségi hátérrel és nagyon sok példa program elérhető a témában.
+
 # Fejlesztési lehetőség
 
 1. Legfőbb probléma az uno kicsi memória mérete okozza. Így a 3 funkció nem rakható össze egy kódban, mert nem lehet ráfordítani. Első lépésként az uno-t egy magára cserélném. 
