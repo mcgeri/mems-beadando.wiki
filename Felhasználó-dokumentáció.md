@@ -59,6 +59,7 @@
    * &field1=30.20&field2=26.80
 
 21. Ellenőrizzük az adatokat a Thnigspeak weboldalán (és a Blynk alaklamzásban).
+![](https://github.com/mcgeri/mems-beadando/blob/master/ThnigSpeakAdat.PNG)
 22. Webserver-es verzió estén, a böngészőbe a soros porti monitoron visszakapott IP címet beírva az alábbi felületet látjuk:
 ![](https://github.com/mcgeri/mems-beadando/blob/master/weboldal.PNG)
 Itt módosítható a frissítés gyakorisága és látható az aktuális utolsó adat, valamint a sikeres frissítések száma.
